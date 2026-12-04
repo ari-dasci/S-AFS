@@ -1,0 +1,13 @@
+{
+ "ds": "Creditcard",
+ "F": 128,
+ "seed": 2021,
+ "origins": 1111,
+ "channels": 29,
+ "test_steps": 142404,
+ "batch_s": 0.662712574005127,
+ "ms_per_origin": 0.5965009667012844,
+ "single_origin_ms": 7.695794105529785,
+ "total_run_s": 94.53129196166992,
+ "gpu": "NVIDIA GeForce RTX 4090"
+}

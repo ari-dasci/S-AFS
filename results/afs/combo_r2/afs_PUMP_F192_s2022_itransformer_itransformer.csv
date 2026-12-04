@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+PUMP,192,2022,itransformer,afs_PUMP_F192_s2022_itransformer.npz,67.85972769150213,19.951430121976895,76.05249786652547

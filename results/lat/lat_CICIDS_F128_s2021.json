@@ -1,0 +1,13 @@
+{
+ "ds": "CICIDS",
+ "F": 128,
+ "seed": 2021,
+ "origins": 664,
+ "channels": 72,
+ "test_steps": 85116,
+ "batch_s": 0.8758289813995361,
+ "ms_per_origin": 1.3190195503005062,
+ "single_origin_ms": 7.58516788482666,
+ "total_run_s": 160.04949522018433,
+ "gpu": "NVIDIA GeForce RTX 4090"
+}

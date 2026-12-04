@@ -1,0 +1,13 @@
+{
+ "ds": "NYC",
+ "F": 128,
+ "seed": 2021,
+ "origins": 33,
+ "channels": 3,
+ "test_steps": 4416,
+ "batch_s": 0.008472919464111328,
+ "ms_per_origin": 0.25675513527610083,
+ "single_origin_ms": 7.888197898864746,
+ "total_run_s": 319.9929084777832,
+ "gpu": "NVIDIA GeForce RTX 4090"
+}

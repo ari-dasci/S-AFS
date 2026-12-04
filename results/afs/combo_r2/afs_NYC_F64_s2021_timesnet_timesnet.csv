@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+NYC,64,2021,timesnet,afs_NYC_F64_s2021_timesnet.npz,85.1817576238377,9.293160209932347,75.17475626802609

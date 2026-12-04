@@ -1,0 +1,13 @@
+{
+ "ds": "CalIt2",
+ "F": 128,
+ "seed": 2021,
+ "origins": 18,
+ "channels": 2,
+ "test_steps": 2520,
+ "batch_s": 0.008409976959228516,
+ "ms_per_origin": 0.467220942179362,
+ "single_origin_ms": 7.95435905456543,
+ "total_run_s": 61.99350953102112,
+ "gpu": "NVIDIA GeForce RTX 4090"
+}

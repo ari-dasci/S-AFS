@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+PSM,128,2023,itransformer,afs_PSM_F128_s2023_itransformer.npz,47.89852948244109,34.34927848512401,72.65704037077187

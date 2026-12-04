@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+DLR,32,2021,patchtst,afs_DLR_F32_s2021_patchtst.npz,95.10096195274001,40.73342109779316,70.9837509050914

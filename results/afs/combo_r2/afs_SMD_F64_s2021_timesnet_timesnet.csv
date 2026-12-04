@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+SMD,64,2021,timesnet,afs_SMD_F64_s2021_timesnet.npz,57.07098239646265,9.902960396079974,74.5089601755219

@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+PSM,64,2021,patchtst,afs_PSM_F64_s2021_patchtst.npz,50.5273015538308,34.73051451828356,73.5427303583127

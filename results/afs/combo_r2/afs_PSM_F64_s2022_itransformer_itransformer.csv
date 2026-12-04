@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+PSM,64,2022,itransformer,afs_PSM_F64_s2022_itransformer.npz,52.23821806078804,36.61987635845126,72.9340675887803

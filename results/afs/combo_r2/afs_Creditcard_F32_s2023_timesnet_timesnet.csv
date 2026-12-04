@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+Creditcard,32,2023,timesnet,afs_Creditcard_F32_s2023_timesnet.npz,44.895849515274165,0.2744293118904134,67.46552202845953

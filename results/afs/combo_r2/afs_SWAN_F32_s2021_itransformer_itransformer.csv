@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+SWAN,32,2021,itransformer,afs_SWAN_F32_s2021_itransformer.npz,37.81895825832091,36.52847263807489,56.51130650985057

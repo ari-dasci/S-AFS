@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+Creditcard,64,2022,pad,afs_Creditcard_F64_s2022_pad.npz,36.484474409276714,0.2084616079423752,64.08933874980895

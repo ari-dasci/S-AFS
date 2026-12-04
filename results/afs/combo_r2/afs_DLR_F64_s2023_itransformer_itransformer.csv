@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+DLR,64,2023,itransformer,afs_DLR_F64_s2023_itransformer.npz,91.45069079985217,50.16478576852988,99.84147345317133

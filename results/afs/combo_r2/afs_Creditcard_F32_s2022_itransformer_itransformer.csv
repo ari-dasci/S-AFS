@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+Creditcard,32,2022,itransformer,afs_Creditcard_F32_s2022_itransformer.npz,47.260318872129645,0.29042146674400166,68.06838707266385

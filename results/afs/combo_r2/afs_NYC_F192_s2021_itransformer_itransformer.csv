@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+NYC,192,2021,itransformer,afs_NYC_F192_s2021_itransformer.npz,72.10500219169815,6.360420492706549,81.40593871775368

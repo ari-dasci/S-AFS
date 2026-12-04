@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+Genesis,32,2023,dlinear,afs_Genesis_F32_s2023_dlinear.npz,76.9377885451656,1.5642499178520453,79.62795026148191

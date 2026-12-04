@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+Creditcard,32,2023,patchtst,afs_Creditcard_F32_s2023_patchtst.npz,47.02129640959953,0.28224747659773114,69.14627689072601

@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+SMD,128,2023,itransformer,afs_SMD_F128_s2023_itransformer.npz,49.11358571270767,7.455708520576971,72.00768921780636

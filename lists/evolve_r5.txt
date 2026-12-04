@@ -1,0 +1,9 @@
+# dataset F seed [options of evolve/evolve_driver6.py]
+DLR 32 2022 --cfg msl --epochs 10
+DLR 32 2023 --cfg msl --epochs 10
+DLR 64 2022 --cfg gecco --epochs 10
+DLR 64 2023 --cfg gecco --epochs 10
+DLR 128 2022 --cfg gecco --epochs 10
+DLR 128 2023 --cfg gecco --epochs 10
+DLR 192 2022 --cfg gecco
+DLR 192 2023 --cfg gecco

@@ -1,0 +1,13 @@
+{
+ "ds": "ECG",
+ "F": 128,
+ "seed": 2021,
+ "origins": 437,
+ "channels": 32,
+ "test_steps": 56105,
+ "batch_s": 0.25482940673828125,
+ "ms_per_origin": 0.5831336538633438,
+ "single_origin_ms": 7.749080657958984,
+ "total_run_s": 131.99375462532043,
+ "gpu": "NVIDIA GeForce RTX 4090"
+}

@@ -1,0 +1,13 @@
+{
+ "ds": "SMD",
+ "F": 128,
+ "seed": 2021,
+ "origins": 5533,
+ "channels": 38,
+ "test_steps": 708420,
+ "batch_s": 4.173001050949097,
+ "ms_per_origin": 0.7542022503070842,
+ "single_origin_ms": 9.752154350280762,
+ "total_run_s": 321.06866908073425,
+ "gpu": "NVIDIA GeForce RTX 4090"
+}

@@ -1,0 +1,13 @@
+{
+ "ds": "Genesis",
+ "F": 128,
+ "seed": 2021,
+ "origins": 97,
+ "channels": 18,
+ "test_steps": 12616,
+ "batch_s": 0.034500837326049805,
+ "ms_per_origin": 0.3556787353201011,
+ "single_origin_ms": 8.177042007446289,
+ "total_run_s": 228.64385986328125,
+ "gpu": "NVIDIA GeForce RTX 4090"
+}

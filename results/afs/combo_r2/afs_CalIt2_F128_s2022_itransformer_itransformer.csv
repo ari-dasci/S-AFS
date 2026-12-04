@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+CalIt2,128,2022,itransformer,afs_CalIt2_F128_s2022_itransformer.npz,22.265167452213877,3.005082866376365,54.288295241457995

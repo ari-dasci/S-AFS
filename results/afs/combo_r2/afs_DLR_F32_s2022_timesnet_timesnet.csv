@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+DLR,32,2022,timesnet,afs_DLR_F32_s2022_timesnet.npz,93.755618577728,14.279341725056513,69.66826891781618

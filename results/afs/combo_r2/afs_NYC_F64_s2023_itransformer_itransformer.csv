@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+NYC,64,2023,itransformer,afs_NYC_F64_s2023_itransformer.npz,63.28149627149499,4.500692670555286,87.01842258840654

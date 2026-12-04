@@ -1,0 +1,13 @@
+{
+ "ds": "GECCO",
+ "F": 128,
+ "seed": 2021,
+ "origins": 540,
+ "channels": 9,
+ "test_steps": 69261,
+ "batch_s": 0.09093689918518066,
+ "ms_per_origin": 0.16840166515774196,
+ "single_origin_ms": 7.974743843078613,
+ "total_run_s": 91.65407919883728,
+ "gpu": "NVIDIA GeForce RTX 4090"
+}

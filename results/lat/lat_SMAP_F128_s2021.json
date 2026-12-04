@@ -1,0 +1,13 @@
+{
+ "ds": "SMAP",
+ "F": 128,
+ "seed": 2021,
+ "origins": 3340,
+ "channels": 25,
+ "test_steps": 427617,
+ "batch_s": 1.6457347869873047,
+ "ms_per_origin": 0.4927349661638637,
+ "single_origin_ms": 7.711291313171387,
+ "total_run_s": 187.88837695121765,
+ "gpu": "NVIDIA GeForce RTX 4090"
+}

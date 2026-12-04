@@ -1,0 +1,13 @@
+{
+ "ds": "DLR",
+ "F": 128,
+ "seed": 2021,
+ "origins": 89,
+ "channels": 9,
+ "test_steps": 11565,
+ "batch_s": 0.018592357635498047,
+ "ms_per_origin": 0.20890289478087692,
+ "single_origin_ms": 7.767677307128906,
+ "total_run_s": 114.4878294467926,
+ "gpu": "NVIDIA GeForce RTX 4090"
+}

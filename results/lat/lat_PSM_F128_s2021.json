@@ -1,0 +1,13 @@
+{
+ "ds": "PSM",
+ "F": 128,
+ "seed": 2021,
+ "origins": 685,
+ "channels": 25,
+ "test_steps": 87841,
+ "batch_s": 0.31526875495910645,
+ "ms_per_origin": 0.460246357604535,
+ "single_origin_ms": 7.6705217361450195,
+ "total_run_s": 160.96873331069946,
+ "gpu": "NVIDIA GeForce RTX 4090"
+}

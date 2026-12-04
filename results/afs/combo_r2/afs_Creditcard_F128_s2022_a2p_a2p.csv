@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+Creditcard,128,2022,a2p,afs_Creditcard_F128_s2022_a2p.npz,49.03156914022184,0.18159479331996276,61.217864001437064

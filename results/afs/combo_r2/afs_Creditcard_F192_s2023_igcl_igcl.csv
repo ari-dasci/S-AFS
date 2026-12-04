@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+Creditcard,192,2023,igcl,afs_Creditcard_F192_s2023_igcl.npz,31.629927442115658,0.17907320791895245,54.545743016571144

@@ -1,0 +1,77 @@
+# dataset F seed [options of evolve/evolve_driver6.py]
+CICIDS 32 2022 --norm none
+CICIDS 32 2023 --norm none
+CICIDS 64 2022 --cfg gecco
+CICIDS 64 2023 --cfg gecco
+CICIDS 128 2022 --cfg gecco --epochs 10
+CICIDS 128 2023 --cfg gecco --epochs 10
+Creditcard 32 2022 --norm none
+Creditcard 32 2023 --norm none
+Creditcard 64 2022 --cfg msl
+Creditcard 64 2023 --cfg msl
+Creditcard 128 2022 --cfg msl
+Creditcard 128 2023 --cfg msl
+Creditcard 192 2022 --norm none
+Creditcard 192 2023 --norm none
+ECG 32 2022 --cfg gecco --epochs 10
+ECG 32 2023 --cfg gecco --epochs 10
+ECG 64 2022 --norm none
+ECG 64 2023 --norm none
+ECG 128 2022 --cfg gecco --epochs 10
+ECG 128 2023 --cfg gecco --epochs 10
+ECG 192 2022 --cfg gecco --epochs 10
+ECG 192 2023 --cfg gecco --epochs 10
+GECCO 32 2022 --norm none
+GECCO 32 2023 --norm none
+GECCO 64 2022 --norm none
+GECCO 64 2023 --norm none
+GECCO 128 2022 --norm none
+GECCO 128 2023 --norm none
+PUMP 32 2022 --norm none
+PUMP 32 2023 --norm none
+PUMP 64 2022 --norm none
+PUMP 64 2023 --norm none
+PUMP 128 2022 --cfg gecco
+PUMP 128 2023 --cfg gecco
+PUMP 192 2022 --norm none
+PUMP 192 2023 --norm none
+SWAN 32 2022 --norm none
+SWAN 32 2023 --norm none
+SWAN 64 2022 --cfg gecco --epochs 10
+SWAN 64 2023 --cfg gecco --epochs 10
+SWAN 128 2022 --cfg msl --epochs 10
+SWAN 128 2023 --cfg msl --epochs 10
+SWAN 192 2022 --norm none
+SWAN 192 2023 --norm none
+CalIt2 32 2022 --cfg gecco
+CalIt2 32 2023 --cfg gecco
+CalIt2 64 2022 --cfg msl --epochs 10
+CalIt2 64 2023 --cfg msl --epochs 10
+CalIt2 128 2022 --norm none
+CalIt2 128 2023 --norm none
+CalIt2 192 2022 --cfg gecco
+CalIt2 192 2023 --cfg gecco
+Genesis 32 2022 --cfg msl
+Genesis 32 2023 --cfg msl
+Genesis 64 2022 --cfg msl --epochs 10
+Genesis 64 2023 --cfg msl --epochs 10
+Genesis 128 2022 --norm none
+Genesis 128 2023 --norm none
+Genesis 192 2022 --norm none
+Genesis 192 2023 --norm none
+MSL 128 2022 --norm none
+MSL 128 2023 --norm none
+NYC 32 2022 --norm none
+NYC 32 2023 --norm none
+NYC 64 2022 --norm none
+NYC 64 2023 --norm none
+PSM 32 2022 --cfg msl
+PSM 32 2023 --cfg msl
+PSM 64 2022 --cfg msl
+PSM 64 2023 --cfg msl
+PSM 128 2022 --cfg gecco --epochs 10
+PSM 128 2023 --cfg gecco --epochs 10
+PSM 192 2022 --cfg gecco
+PSM 192 2023 --cfg gecco
+SMD 128 2022 --norm none
+SMD 128 2023 --norm none

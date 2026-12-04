@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+SMD,32,2022,timesnet,afs_SMD_F32_s2022_timesnet.npz,62.05263326819722,11.1416570112592,76.0937231040318

@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+DLR,32,2022,itransformer,afs_DLR_F32_s2022_itransformer.npz,95.2750264573911,42.97513595962695,73.2434338572802

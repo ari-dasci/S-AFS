@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+NYC,32,2022,patchtst,afs_NYC_F32_s2022_patchtst.npz,76.3067514199489,7.792482680526216,85.93597243703576

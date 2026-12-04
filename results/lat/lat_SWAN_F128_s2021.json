@@ -1,0 +1,13 @@
+{
+ "ds": "SWAN",
+ "F": 128,
+ "seed": 2021,
+ "origins": 468,
+ "channels": 38,
+ "test_steps": 60000,
+ "batch_s": 0.3279602527618408,
+ "ms_per_origin": 0.7007697708586342,
+ "single_origin_ms": 8.577585220336914,
+ "total_run_s": 79.29736495018005,
+ "gpu": "NVIDIA GeForce RTX 4090"
+}

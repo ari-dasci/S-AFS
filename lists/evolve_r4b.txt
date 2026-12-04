@@ -1,0 +1,61 @@
+# dataset F seed [options of evolve/evolve_driver6.py]
+DLR 32 2021 --norm none
+DLR 64 2021 --norm none
+DLR 128 2021 --norm none
+DLR 192 2021 --norm none
+DLR 32 2021 --cfg gecco --epochs 10
+DLR 64 2021 --cfg gecco --epochs 10
+DLR 128 2021 --cfg gecco --epochs 10
+DLR 192 2021 --cfg gecco --epochs 10
+DLR 32 2021 --cfg gecco
+DLR 64 2021 --cfg gecco
+DLR 128 2021 --cfg gecco
+DLR 192 2021 --cfg gecco
+DLR 32 2021 --cfg msl --epochs 10
+DLR 64 2021 --cfg msl --epochs 10
+DLR 128 2021 --cfg msl --epochs 10
+DLR 192 2021 --cfg msl --epochs 10
+DLR 32 2021 --cfg msl
+DLR 64 2021 --cfg msl
+DLR 128 2021 --cfg msl
+DLR 192 2021 --cfg msl
+SMAP 32 2021 --norm none
+SMAP 64 2021 --norm none
+SMAP 128 2021 --norm none
+SMAP 192 2021 --norm none
+SMAP 32 2021 --cfg gecco --epochs 10
+SMAP 64 2021 --cfg gecco --epochs 10
+SMAP 128 2021 --cfg gecco --epochs 10
+SMAP 192 2021 --cfg gecco --epochs 10
+SMAP 32 2021 --cfg gecco
+SMAP 64 2021 --cfg gecco
+SMAP 128 2021 --cfg gecco
+SMAP 192 2021 --cfg gecco
+SMAP 32 2021 --cfg msl --epochs 10
+SMAP 64 2021 --cfg msl --epochs 10
+SMAP 128 2021 --cfg msl --epochs 10
+SMAP 192 2021 --cfg msl --epochs 10
+SMAP 32 2021 --cfg msl
+SMAP 64 2021 --cfg msl
+SMAP 128 2021 --cfg msl
+SMAP 192 2021 --cfg msl
+SWAT 32 2021 --norm none
+SWAT 64 2021 --norm none
+SWAT 128 2021 --norm none
+SWAT 192 2021 --norm none
+SWAT 32 2021 --cfg gecco --epochs 10
+SWAT 64 2021 --cfg gecco --epochs 10
+SWAT 128 2021 --cfg gecco --epochs 10
+SWAT 192 2021 --cfg gecco --epochs 10
+SWAT 32 2021 --cfg gecco
+SWAT 64 2021 --cfg gecco
+SWAT 128 2021 --cfg gecco
+SWAT 192 2021 --cfg gecco
+SWAT 32 2021 --cfg msl --epochs 10
+SWAT 64 2021 --cfg msl --epochs 10
+SWAT 128 2021 --cfg msl --epochs 10
+SWAT 192 2021 --cfg msl --epochs 10
+SWAT 32 2021 --cfg msl
+SWAT 64 2021 --cfg msl
+SWAT 128 2021 --cfg msl
+SWAT 192 2021 --cfg msl

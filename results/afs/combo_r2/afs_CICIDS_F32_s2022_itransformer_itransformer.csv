@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+CICIDS,32,2022,itransformer,afs_CICIDS_F32_s2022_itransformer.npz,42.36088235484918,0.12776412912118595,60.663370432056

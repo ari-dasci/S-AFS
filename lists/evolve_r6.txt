@@ -1,0 +1,9 @@
+# dataset F seed [options of evolve/evolve_driver6.py]
+SMAP 32 2022 --norm none
+SMAP 32 2023 --norm none
+SMAP 64 2022 --cfg gecco
+SMAP 64 2023 --cfg gecco
+SMAP 128 2022 --norm none
+SMAP 128 2023 --norm none
+SMAP 192 2022 --norm none
+SMAP 192 2023 --norm none

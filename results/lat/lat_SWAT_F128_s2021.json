@@ -1,0 +1,13 @@
+{
+ "ds": "SWAT",
+ "F": 128,
+ "seed": 2021,
+ "origins": 3514,
+ "channels": 51,
+ "test_steps": 449919,
+ "batch_s": 3.6083977222442627,
+ "ms_per_origin": 1.0268633244861305,
+ "single_origin_ms": 7.745862007141113,
+ "total_run_s": 458.9980163574219,
+ "gpu": "NVIDIA GeForce RTX 4090"
+}

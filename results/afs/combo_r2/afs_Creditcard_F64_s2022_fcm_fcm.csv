@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+Creditcard,64,2022,fcm,afs_Creditcard_F64_s2022_fcm.npz,43.086449608696434,0.2334146978997243,65.59677125288262

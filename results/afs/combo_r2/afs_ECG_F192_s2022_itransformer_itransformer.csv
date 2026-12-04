@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+ECG,192,2022,itransformer,afs_ECG_F192_s2022_itransformer.npz,64.78481236657443,29.93309065135531,67.62130770969883

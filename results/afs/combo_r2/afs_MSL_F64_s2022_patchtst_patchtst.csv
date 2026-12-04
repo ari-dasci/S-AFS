@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+MSL,64,2022,patchtst,afs_MSL_F64_s2022_patchtst.npz,73.34547794707798,28.6151949974187,75.11211858489146

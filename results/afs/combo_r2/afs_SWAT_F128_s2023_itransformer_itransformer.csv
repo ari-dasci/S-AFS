@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+SWAT,128,2023,itransformer,afs_SWAT_F128_s2023_itransformer.npz,31.931540582512476,11.027281121196836,72.41547327759845

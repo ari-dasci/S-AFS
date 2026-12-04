@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+Genesis,128,2021,itransformer,afs_Genesis_F128_s2021_itransformer.npz,74.84261997298567,1.6099918780493316,75.14129993897886

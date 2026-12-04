@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+MSL,64,2022,timesnet,afs_MSL_F64_s2022_timesnet.npz,71.5820944772789,25.99880702280663,75.80845469251173

@@ -1,0 +1,145 @@
+# dataset F seed [options of evolve/evolve_driver6.py]
+SMD 32 2021 --norm none
+SMD 128 2021 --norm none
+SMD 192 2021 --norm none
+SMD 64 2021 --norm none
+RFTF 32 2021 --norm none
+RFTF 128 2021 --norm none
+RFTF 128 2022 --norm none
+RFTF 64 2023 --norm none
+SWAN 32 2021 --norm none
+RFTF 192 2021 --norm none
+RFTF 192 2023 --norm none
+PSM 64 2021 --norm none
+CICIDS 64 2021 --norm none
+ECG 128 2021 --norm none
+SWAN 192 2021 --norm none
+NYC 192 2021 --norm none
+GECCO 192 2021 --norm none
+NYC 32 2021 --norm none
+Genesis 128 2021 --norm none
+Genesis 64 2021 --norm none
+CICIDS 32 2021 --cfg gecco
+SWAN 32 2021 --cfg gecco
+Creditcard 32 2021 --cfg msl
+ECG 192 2021 --cfg gecco
+Creditcard 128 2021 --cfg gecco
+SWAN 32 2021 --cfg msl
+PSM 128 2021 --cfg msl
+PUMP 128 2021 --cfg gecco
+Creditcard 192 2021 --cfg msl
+CICIDS 128 2021 --cfg msl
+PSM 192 2021 --cfg msl
+PSM 64 2021 --cfg gecco
+SWAN 128 2021 --cfg gecco
+PUMP 192 2021 --cfg msl
+ECG 32 2021 --cfg msl
+Creditcard 64 2021 --cfg gecco
+CICIDS 192 2021 --cfg gecco
+SWAN 192 2021 --cfg gecco
+SWAN 64 2021 --cfg msl
+NYC 192 2021 --cfg gecco
+PUMP 64 2021 --cfg msl
+ECG 64 2021 --cfg gecco
+NYC 128 2021 --cfg msl
+CalIt2 192 2021 --cfg msl
+NYC 64 2021 --cfg gecco
+Genesis 64 2021 --cfg gecco
+Genesis 192 2021 --cfg msl
+CalIt2 32 2021 --cfg msl
+CalIt2 128 2021 --cfg msl
+CalIt2 64 2021 --cfg msl
+ECG 192 2021 --cfg gecco --epochs 10
+Creditcard 128 2021 --cfg gecco --epochs 10
+PSM 128 2021 --cfg msl --epochs 10
+PSM 128 2021 --cfg gecco --epochs 10
+PUMP 128 2021 --cfg msl --epochs 10
+Creditcard 192 2021 --cfg msl --epochs 10
+CICIDS 128 2021 --cfg msl --epochs 10
+CICIDS 128 2021 --cfg gecco --epochs 10
+SWAN 128 2021 --cfg gecco --epochs 10
+ECG 32 2021 --cfg msl --epochs 10
+Creditcard 64 2021 --cfg msl --epochs 10
+CICIDS 192 2021 --cfg gecco --epochs 10
+ECG 128 2021 --cfg gecco --epochs 10
+SWAN 192 2021 --cfg msl --epochs 10
+SWAN 64 2021 --cfg gecco --epochs 10
+NYC 192 2021 --cfg msl --epochs 10
+PUMP 64 2021 --cfg msl --epochs 10
+PUMP 64 2021 --cfg gecco --epochs 10
+ECG 64 2021 --cfg gecco --epochs 10
+NYC 32 2021 --cfg msl --epochs 10
+NYC 128 2021 --cfg msl --epochs 10
+CalIt2 192 2021 --cfg msl --epochs 10
+NYC 64 2021 --cfg gecco --epochs 10
+NYC 32 2021 --cfg gecco --epochs 10
+Genesis 32 2021 --cfg msl --epochs 10
+Genesis 64 2021 --cfg gecco --epochs 10
+Genesis 32 2021 --cfg gecco --epochs 10
+CalIt2 128 2021 --cfg msl --epochs 10
+CalIt2 64 2021 --cfg gecco --epochs 10
+CalIt2 32 2021 --cfg gecco --epochs 10
+GECCO 32 2021 --norm none
+RFTF 32 2022 --norm none
+RFTF 128 2023 --norm none
+RFTF 64 2022 --norm none
+PSM 128 2021 --norm none
+PUMP 128 2021 --norm none
+RFTF 192 2022 --norm none
+PSM 192 2021 --norm none
+SWAN 128 2021 --norm none
+GECCO 128 2021 --norm none
+ECG 32 2021 --norm none
+SWAN 64 2021 --norm none
+GECCO 64 2021 --norm none
+PUMP 64 2021 --norm none
+MSL 64 2021 --norm none
+ECG 64 2021 --norm none
+NYC 128 2021 --norm none
+Genesis 192 2021 --norm none
+CalIt2 32 2021 --norm none
+PUMP 32 2021 --cfg gecco
+PSM 32 2021 --cfg gecco
+CICIDS 32 2021 --cfg msl
+ECG 192 2021 --cfg msl
+PUMP 32 2021 --cfg msl
+Creditcard 128 2021 --cfg msl
+PSM 32 2021 --cfg msl
+NYC 32 2021 --cfg gecco
+Creditcard 192 2021 --cfg gecco
+PSM 192 2021 --cfg gecco
+PUMP 192 2021 --cfg gecco
+Creditcard 64 2021 --cfg msl
+CICIDS 192 2021 --cfg msl
+CICIDS 64 2021 --cfg gecco
+ECG 128 2021 --cfg gecco
+Genesis 32 2021 --cfg gecco
+CalIt2 32 2021 --cfg gecco
+CalIt2 192 2021 --cfg gecco
+NYC 64 2021 --cfg msl
+Genesis 32 2021 --cfg msl
+Genesis 128 2021 --cfg gecco
+CalIt2 128 2021 --cfg gecco
+CalIt2 64 2021 --cfg gecco
+Creditcard 32 2021 --cfg msl --epochs 10
+PUMP 32 2021 --cfg msl --epochs 10
+SWAN 32 2021 --cfg msl --epochs 10
+Creditcard 32 2021 --cfg gecco --epochs 10
+PUMP 128 2021 --cfg gecco --epochs 10
+Creditcard 192 2021 --cfg gecco --epochs 10
+SWAN 32 2021 --cfg gecco --epochs 10
+PSM 64 2021 --cfg msl --epochs 10
+SWAN 128 2021 --cfg msl --epochs 10
+PUMP 192 2021 --cfg msl --epochs 10
+Creditcard 64 2021 --cfg gecco --epochs 10
+CICIDS 64 2021 --cfg msl --epochs 10
+SWAN 64 2021 --cfg msl --epochs 10
+NYC 192 2021 --cfg gecco --epochs 10
+ECG 64 2021 --cfg msl --epochs 10
+NYC 64 2021 --cfg msl --epochs 10
+Genesis 128 2021 --cfg msl --epochs 10
+Genesis 192 2021 --cfg gecco --epochs 10
+CalIt2 128 2021 --cfg gecco --epochs 10
+CalIt2 64 2021 --cfg msl --epochs 10
+PSM 32 2021 --cfg gecco --epochs 10
+PUMP 32 2021 --cfg gecco --epochs 10

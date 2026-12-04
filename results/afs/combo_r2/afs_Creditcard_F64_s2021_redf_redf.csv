@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+Creditcard,64,2021,redf,afs_Creditcard_F64_s2021_redf.npz,45.69119215628447,0.22576818355072725,66.92286586006527

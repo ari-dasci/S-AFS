@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+SWAN,192,2023,itransformer,afs_SWAN_F192_s2023_itransformer.npz,35.43787750728895,35.33956766929208,55.21268638170193

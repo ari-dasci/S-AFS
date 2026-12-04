@@ -1,0 +1,13 @@
+{
+ "ds": "PUMP",
+ "F": 128,
+ "seed": 2021,
+ "origins": 1119,
+ "channels": 44,
+ "test_steps": 143401,
+ "batch_s": 0.9022037982940674,
+ "ms_per_origin": 0.8062589797087286,
+ "single_origin_ms": 7.709145545959473,
+ "total_run_s": 264.14986395835876,
+ "gpu": "NVIDIA GeForce RTX 4090"
+}

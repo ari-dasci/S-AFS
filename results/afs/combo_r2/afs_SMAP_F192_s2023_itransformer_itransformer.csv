@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+SMAP,192,2023,itransformer,afs_SMAP_F192_s2023_itransformer.npz,39.21032931838751,13.038864800009318,52.80103686224661

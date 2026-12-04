@@ -1,0 +1,2 @@
+ds,F,seed,variant,file,VUS_ROC,VUS_PR,AFF_best
+GECCO,32,2023,itransformer,afs_GECCO_F32_s2023_itransformer.npz,75.68396217202127,7.154673225354004,73.7841157722667
