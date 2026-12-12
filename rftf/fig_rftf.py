@@ -1,14 +1,15 @@
 """Figure of the RFTF case study: for three experiments, the deviation of each channel from the first 26 pulses (top) and
 the warning value of AFS and EVOLVE at each origin, rescaled with their validation scores (bottom).
-Usage: python rftf/fig_rftf.py <AFS dir> <EVOLVE dir> <RFTF data dir> <out prefix> [F=32] [seed=2021] [tests=1,8,19]
+Usage: python rftf/fig_rftf.py <AFS dir> <EVOLVE dir> <RFTF data dir> <out prefix> [F=32] [seed=2021] [tests=1,8,19] [tag=_v6v]
 """
 import sys, json, numpy as np
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from matplotlib.colors import LogNorm
 dafs, devo, dd, out = sys.argv[1:5]; F = int(sys.argv[5]) if len(sys.argv) > 5 else 32; seed = int(sys.argv[6]) if len(sys.argv) > 6 else 2021
 tests = [int(t) for t in (sys.argv[7] if len(sys.argv) > 7 else '1,8,19').split(',')]
+TAG = sys.argv[8] if len(sys.argv) > 8 else '_v6v'
 m = json.load(open(f'{dd}/RFTF_meta.json')); X = np.load(f'{dd}/RFTF_test.npy'); L = m['L']; B = m['bounds']; PER = m['pulse_period_s']
-A = np.load(f'{dafs}/afs_RFTF_F{F}_s{seed}_v6v.npz'); E = np.load(f'{devo}/evolve_RFTF_official_F{F}_s{seed}.npz'); T = int(A['T'])
+A = np.load(f'{dafs}/afs_RFTF_F{F}_s{seed}{TAG}.npz'); E = np.load(f'{devo}/evolve_RFTF_official_F{F}_s{seed}.npz'); T = int(A['T'])
 W = {}
 for name, s, v in [('AFS', A['r'], A['val_rec'] + A['val_pca'] + A['val_unc']), ('EVOLVE', E['post_test'], E['post_val'])]:
     w, vv = s.mean(1), v.mean(1); med, q = np.median(vv), np.percentile(vv, 99); W[name] = ((w - med) / (q - med), 1.0)

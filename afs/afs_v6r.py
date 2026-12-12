@@ -263,12 +263,16 @@ ucal = lambda u: agg((u - UM[None, :, None]) / US[None, :, None], 1)
 uva = ucal(uv); um_, us_ = uva.mean().item(), uva.std().item() + EPS
 r_unc = ((ucal(unc_raw(Zte, Ote - T)) - um_) / us_).cpu().numpy()
 loga_v, lat_v = score_and_feat(Zva, Ov3 - T); ph_v = pca_hist(p_va, Ov3 - T)
-with torch.no_grad(): out_v = head(feats(loga_v, lat_v, ph_v))[0].cpu().numpy()
+with torch.no_grad(): out_v, pers_v = [t.cpu().numpy() for t in head(feats(loga_v, lat_v, ph_v))]
 v_rec, v_pca, v_unc = out_v[:, :F], out_v[:, F:], ((uva - um_) / us_).cpu().numpy()
 w = 0.5 ** (np.arange(T)[::-1] / 16); ewm = lambda h: (h * w).sum(1) / w.sum()
 am, phn = agg(cal(loga), 1).cpu().numpy(), ph.cpu().numpy()
 abl = {'estado_rec_ewm16': ewm(am), 'estado_pca_ewm16': ewm(phn),
        'estado_suma_ewm16': (ewm(am) - y1m.item()) / y1s.item() + (ewm(phn) - y2m.item()) / y2s.item()}
+# the same variants on the (normal) validation split, for the label-free warning threshold of the case-study table
+am_v, phn_v = agg(cal(loga_v), 1).cpu().numpy(), ph_v.cpu().numpy()
+abl['val_estado_suma_ewm16'] = (ewm(am_v) - y1m.item()) / y1s.item() + (ewm(phn_v) - y2m.item()) / y2s.item()
+abl['val_pers'] = pers_v[:, :F] + pers_v[:, F:]
 fn = f'{a.out}/afs_{a.ds}_F{F}_s{a.seed}{a.tag}.npz'
 np.savez_compressed(fn, r=(r_rec + r_pca + r_unc).astype(np.float32), r_base=(r_rec + r_pca).astype(np.float32), r_unc=r_unc.astype(np.float32), r_pers=(pers[:, :F] + pers[:, F:]).astype(np.float32), r_rec=r_rec.astype(np.float32), r_pca=r_pca.astype(np.float32), val_rec=v_rec.astype(np.float32), val_pca=v_pca.astype(np.float32), val_unc=v_unc.astype(np.float32),
                     origins=Ote, T=T, F=F, **({'test_label': YTE} if YTE is not None else {}), det_rec=series_score(Zte).cpu().numpy().astype(np.float32), det_pca=p_te.cpu().numpy().astype(np.float32), val_mse=best2, steps1_val=best, n_pca=kk, **{k: v.astype(np.float32) for k, v in abl.items()})

@@ -1,0 +1,10 @@
+# dataset F seed [options of evolve/evolve_driver6.py]  (official configuration with F = 128 on SMD, PSM and MSL, repeated saving the scores; see evaluation/evolve128_scores.py)
+SMD 128 2021
+SMD 128 2022
+SMD 128 2023
+PSM 128 2021
+PSM 128 2022
+PSM 128 2023
+MSL 128 2021
+MSL 128 2022
+MSL 128 2023

@@ -6,7 +6,7 @@ import sys, os, glob, numpy as np, pandas as pd
 from scipy.stats import wilcoxon
 root = sys.argv[1]; RA = os.path.join(root, 'results', 'afs'); MET = ['VUS_ROC', 'VUS_PR']
 DEV = ['MSL', 'PSM', 'SMD', 'SWAN', 'GECCO', 'Genesis']; ADD = ['CalIt2', 'NYC', 'ECG', 'PUMP', 'CICIDS', 'Creditcard']
-NEW = ['DLR', 'SMAP']
+NEW = ['DLR', 'SMAP', 'SWAT']
 ALLD = DEV + ADD + NEW
 GA = ['AFS', 'AFS_sin_u', 'afs+var', 'v12_var', 'v12var+var']; GE = ['official', 'nonorm', 'cfgM_e10', 'cfgG_e10', 'cfgM_eoff', 'cfgG_eoff']
 rows = []
@@ -38,6 +38,7 @@ R23 = pd.DataFrame([M23.loc[(d, F, v)] for (d, F), v in S21.variant.items() if (
                    index=pd.MultiIndex.from_tuples([(d, F) for (d, F), v in S21.variant.items() if (d, F, v) in M23.index], names=['ds', 'F']))
 print('\nconfiguración elegida por AFS (veces):', SA.variant.value_counts().to_dict())
 print('configuración elegida por EVOLVE (veces):', SE.variant.value_counts().to_dict())
+print('elegida por AFS con la semilla 2021 (veces):', S21.variant.value_counts().to_dict())
 P = pd.read_csv(os.path.join(root, 'results', 'stats', 'evolve_published_tableVI.csv')); P = P[P.method == 'EVOLVE']
 K = {'VUS_ROC': 'VROC', 'VUS_PR': 'VPR', 'AFF_best': 'AFF'}
 PUB = pd.DataFrame([dict(ds=d, F=int(r.F), **{m: r[f'{d}_{K[m]}'] for m in MET}) for _, r in P.iterrows() for d in DEV]).set_index(['ds', 'F'])
@@ -48,7 +49,7 @@ def compare(X, Y, nx, ny):
     for m in MET:
         d = (X.loc[cells, m] - Y.loc[cells, m]).values
         mx = X.loc[cells, m].groupby(level=0).mean(); my = Y.loc[cells, m].groupby(level=0).mean(); dd = (mx - my).values
-        p = wilcoxon(d).pvalue if len(d) > 5 and np.any(d) else np.nan; p2 = wilcoxon(dd).pvalue if len(dd) > 5 and np.any(dd) else np.nan
+        p = wilcoxon(d, method='exact').pvalue if len(d) > 5 and np.any(d) else np.nan; p2 = wilcoxon(dd, method='exact').pvalue if len(dd) > 5 and np.any(dd) else np.nan
         per = ' '.join(f'{k}:{mx[k]:.1f}/{my[k]:.1f}' for k in ALLD if k in mx.index)
         print(f'  {m:8s} {mx.mean():6.2f} vs {my.mean():6.2f} | celdas {int((d > 0).sum())}/{len(d)} p={p:.4f} | conjuntos {int((dd > 0).sum())}/{len(dd)} p={p2:.4f}\n      [{per}]')
         RES[nx, ny][m] = dict(x=mx.mean(), y=my.mean(), cw=int((d > 0).sum()), cn=len(d), cp=p, dw=int((dd > 0).sum()), dn=len(dd), dp=p2)

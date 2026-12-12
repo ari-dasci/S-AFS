@@ -11,7 +11,7 @@ ap.add_argument('--seed', type=int, default=2021); ap.add_argument('--F', type=i
 ap.add_argument('--steps1', type=int, default=40000); ap.add_argument('--tag', default='')
 a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
 VS = {'MSL': 46653, 'PSM': 105984, 'SMD': 566724}
-TABLEN = {'GECCO': 69260, 'SWAN': 60000, 'Genesis': 3604, 'CalIt2': 2520, 'NYC': 13104, 'PUMP': 76901, 'CICIDS': 85115, 'Creditcard': 142403, 'ECG': 56104}
+TABLEN = {'GECCO': 69260, 'SWAN': 60000, 'Genesis': 3604, 'CalIt2': 2520, 'NYC': 13104, 'PUMP': 76901, 'CICIDS': 85115, 'Creditcard': 142403, 'ECG': 56104, 'DLR': 11565, 'SMAP': 135183, 'SWAT': 495000}
 YTE = None
 T, P, F = 96, 8, a.F; NP = T // P; D, EPS = 128, 1e-6
 torch.manual_seed(a.seed); np.random.seed(a.seed); rng = np.random.default_rng(a.seed)
